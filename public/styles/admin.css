@@ -606,6 +606,9 @@
   }
 }
 @media (max-width: 600px) {
+  #managerTable { container-type: inline-size; }
+  /* Reserve space for the sticky action column and the title gutter. */
+  #managerTable .title-copy { max-width: calc(100cqw - 186px); }
   .upload-entry { padding: 28px 20px; gap: 20px; text-align: left; align-items: flex-start; }
   .upload-entry-copy h2 { font-size: 20px; }
   .upload-entry-actions { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
