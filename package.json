@@ -16,7 +16,7 @@
     "@fastify/multipart": "^9.3.0",
     "@fastify/static": "^10.1.6",
     "chokidar": "^4.0.3",
-    "fastify": "^5.12.7",
+    "fastify": "^5.12.10",
     "linkedom": "^0.18.12"
   },
   "displayName": "猎看文档系统",
